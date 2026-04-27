@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\frmwindowiner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|solutionrelative:frmwindowiner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\frmwindowiner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|solutionrelative:frmwindowiner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|c:\\programming c\u002B\u002B hadhod\\c# course 14\\tic-tac-toe game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE9E621-11C0-4C04-BCEE-EF4FDA6BE987}|Tic-Tac-Toe Game.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 238,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAvwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T17:52:49.118Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmWindoWiner.cs",
+              "DocumentMoniker": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\frmWindoWiner.cs",
+              "RelativeDocumentMoniker": "frmWindoWiner.cs",
+              "ToolTip": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\frmWindoWiner.cs",
+              "RelativeToolTip": "frmWindoWiner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T17:29:21.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmWindoWiner.cs [Design]",
+              "DocumentMoniker": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\frmWindoWiner.cs",
+              "RelativeDocumentMoniker": "frmWindoWiner.cs",
+              "ToolTip": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\frmWindoWiner.cs [Design]",
+              "RelativeToolTip": "frmWindoWiner.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T17:00:53.222Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:54:22.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAWwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T17:15:26.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Programming C\u002B\u002B Hadhod\\C# Course 14\\Tic-Tac-Toe Game\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:50:02.056Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 693,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d3750d8a-574b-4fb3-b7e2-aa8af40e8231}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
